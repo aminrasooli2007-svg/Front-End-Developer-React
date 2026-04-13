@@ -3,5 +3,5 @@
   <h1>Amin_Rasooli</h1>
 </div>
 
-<h3>Skills: </h3>
-<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,react,git,github,figma#' alt='languages'>
+<h3>My Skills: </h3>
+<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,react,git,github,figma&perline=3' alt='languages'>
