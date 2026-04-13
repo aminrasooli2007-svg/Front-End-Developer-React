@@ -4,4 +4,4 @@
 </div>
 
 <h3>Skills: </h3>
-<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,react,figma#' alt='languages'>
+<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,react,git,github,figma#' alt='languages'>
